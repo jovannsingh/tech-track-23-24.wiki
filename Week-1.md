@@ -1,1 +1,0 @@
-Wat ik in week 1 heb gedaan:
