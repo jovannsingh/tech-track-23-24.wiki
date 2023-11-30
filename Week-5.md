@@ -12,7 +12,8 @@ But luckily, Vincent stepped in and helped me out. I was struggling with the sta
     `.range([0, width])`
 
 And here you go it was working exactly how I wanted it to be:
-<img width="1141" alt="Screenshot 2023-11-30 at 00 47 54" src="https://github.com/jovannsingh/tech-track-23-24/assets/91875010/3f784344-da5e-4a3a-ad03-d85f53ed09a8">
+
+<img width="500" alt="Screenshot 2023-11-30 at 00 47 54" src="https://github.com/jovannsingh/tech-track-23-24/assets/91875010/3f784344-da5e-4a3a-ad03-d85f53ed09a8">
 
 Now, my goal was to connect the stacked bar chart to the dropdown I made for the bar chart. I wanted both charts to showcase the data of the player chosen from the dropdown. However, I faced difficulties in connecting the stacked bar chart while the bar chart was working and changing. After many attempts, I discovered that to make it work, the code of the stacked bar chart needed to be in the same component as the code of the bar chart. However, in my case, the code for the stacked bar chart was in a component called "Tweedegrafiek.svelte" and the code for the bar chart was in "Test.svelte"
 
