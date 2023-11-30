@@ -2,8 +2,8 @@ This week was tough for me as I struggled with the code, stuck at the bar chart.
 
 After many attempts, it finally worked as intended. I decided to make a stacked bar chart, but I was lost and couldn't figure it out. Chat GPT wasn't much help. The main issue was I couldn't change the width of the chart; the height was fine, but the width wouldn't budge.
 
-<img width="542" alt="Screenshot 2023-11-30 at 00 41 58" src="https://github.com/jovannsingh/tech-track-23-24/assets/91875010/97f13c35-ff9f-4e8f-90a2-1bffa2eefa92">
-<img width="1164" alt="Screenshot 2023-11-30 at 00 41 46" src="https://github.com/jovannsingh/tech-track-23-24/assets/91875010/54e74071-6745-4e12-99ed-d107f8641cae">
+<img width="300" alt="Screenshot 2023-11-30 at 00 41 58" src="https://github.com/jovannsingh/tech-track-23-24/assets/91875010/97f13c35-ff9f-4e8f-90a2-1bffa2eefa92">
+<img width="400" alt="Screenshot 2023-11-30 at 00 41 46" src="https://github.com/jovannsingh/tech-track-23-24/assets/91875010/54e74071-6745-4e12-99ed-d107f8641cae">
 
 But luckily, Vincent stepped in and helped me out. I was struggling with the stacked bar chart, unsure of where to stop counting the data and determining the maximum total, which in this case was 540 (the number of goals). Vincent provided assistance with the code, and it started working perfectly.
 
